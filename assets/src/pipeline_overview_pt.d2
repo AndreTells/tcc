@@ -1,0 +1,47 @@
+direction: right
+
+github_repos: {
+  label: Repos Github 
+  style.multiple: true
+}
+
+glibc: {
+  label: GNU libc
+}
+
+glibc_miner: {
+  label: Minerador de\n Declaração de Funções
+}
+
+miner: {
+  label: Minerador do\n Grafo de Chamados
+}
+
+filter: {
+  label: Pré Processamento
+}
+
+github_repos -> miner
+glibc -> glibc_miner 
+
+glibc_miner -> filter
+miner -> filter
+
+container: Pattern Mining{
+  direction: right
+  itemset: {
+    label: Mineração de\n Regras de Associação
+  }
+
+  clustering: {
+    label: Mineração por Clusters
+  }
+
+  probabilistic_models: {
+    label: Modelos \nProbabilisticos 
+  }
+}
+
+filter -> container.itemset 
+filter -> container.clustering
+filter -> container.probabilistic_models
