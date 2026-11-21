@@ -1,3 +1,26 @@
+# Package Layout
+
+- `call_graph_miner/`: contains the code for generating the call graph given a
+  folder containing a list of repositories.
+- `clustering_pattern_miner/`: Program that, given a call graph .csv file,
+  outputs api usage patterns utilizing the clustering algorithm.
+- `dataset_description/`: A short set of scripts used to for statistical tests
+  on the call graph .csv file.
+- `detected_patterns/`: .txt files containing the patterns found by each of the
+  methods tested in the present study.
+- `evaluation/`: A short set of scripts to evaluate the patterns found by the
+  algorithm based upon the original .csv call graph file
+- `filter_mined_data/`: A program that filters down the call graph mined from
+  the project down to only those useful for the study
+- `itemset_pattern_miner/`: Program that, given a call graph .csv file, outputs
+  api usage patterns utilizing the association rule pattern mining algorithm.
+- `list_glibc_functions/`:
+- `probabilistic_pattern_miner/`: Program that, given a call graph .csv file,
+  outputs api usage patterns utilizing the probabilistic api miner algorithm.
+- `relatorio/`: The .tex files for the written report 
+- `repo_list_generator/`: A program that queries github for repos with C code
+  that have over 1500 stars.
+
 # Description
 
 ![pipeline](./assets/pipeline_overview.svg)
