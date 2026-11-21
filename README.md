@@ -24,3 +24,15 @@ And to operate the latter utilize:
   cd <sub-folder>
   nix-shell
 ```
+
+# Run time Dependencies
+
+The project was designed using the nix language along with a pinned version of
+nixpkgs to ensure reproducibility of the code. As such, the only dependency that
+needs to be installed to interact with the code is the `nix` software itself,
+which can be done via their
+[website](https://wiki.nixos.org/wiki/Nix_Installation_Guide) depending on your
+current OS.
+
+The remaining dependencies are all outlined in the above described `default.nix`
+and `shell.nix` files in each of the sub-folders.
